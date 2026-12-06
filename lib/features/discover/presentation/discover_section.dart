@@ -31,8 +31,9 @@ class _DiscoverSectionState extends ConsumerState<DiscoverSection> {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final catalog = ref.watch(discoverCatalogProvider).value;
-    if (catalog == null || catalog.items.isEmpty)
+    if (catalog == null || catalog.items.isEmpty) {
       return const SizedBox.shrink();
+    }
 
     final q = _query.text.trim().toLowerCase();
     final items = catalog.items.where((i) {

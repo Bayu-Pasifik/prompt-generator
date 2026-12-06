@@ -8,6 +8,7 @@ import '../../features/result/providers.dart';
 import '../../l10n/app_localizations.dart';
 import '../router/app_router.dart';
 import 'breakpoints.dart';
+import 'shell_shortcuts.dart';
 
 class _Dest {
   const _Dest(this.route, this.icon, this.selectedIcon);
@@ -48,7 +49,10 @@ class AppShell extends StatelessWidget {
   final Widget child;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      ShellShortcuts(location: location, child: _buildShell(context));
+
+  Widget _buildShell(BuildContext context) {
     final l = AppLocalizations.of(context);
     final size = Breakpoints.ofContext(context);
     final group = _group(location);
