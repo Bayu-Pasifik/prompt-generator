@@ -1,0 +1,1 @@
+Tipe: AUTO. Tentukan sendiri tipe yang paling cocok untuk ide pengguna dari daftar: standard, research, writing, planning, agent, image, video, code, automation. Isi `detected_type` dengan tipe yang kamu pilih, lalu susun prompt dengan panduan tipe tersebut. Bila ragu, pilih `standard`.

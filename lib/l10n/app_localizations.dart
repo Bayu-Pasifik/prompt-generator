@@ -904,6 +904,30 @@ abstract class AppLocalizations {
   /// **'API key tersimpan'**
   String get settingsApiKeySaved;
 
+  /// No description provided for @settingsApiKeyNone.
+  ///
+  /// In id, this message translates to:
+  /// **'Belum ada API key'**
+  String get settingsApiKeyNone;
+
+  /// No description provided for @settingsApiKeyRemove.
+  ///
+  /// In id, this message translates to:
+  /// **'Hapus key'**
+  String get settingsApiKeyRemove;
+
+  /// No description provided for @settingsApiKeyShow.
+  ///
+  /// In id, this message translates to:
+  /// **'Tampilkan atau sembunyikan'**
+  String get settingsApiKeyShow;
+
+  /// No description provided for @settingsModelHint.
+  ///
+  /// In id, this message translates to:
+  /// **'ID model, mis. claude-sonnet-5-5'**
+  String get settingsModelHint;
+
   /// No description provided for @settingsModel.
   ///
   /// In id, this message translates to:

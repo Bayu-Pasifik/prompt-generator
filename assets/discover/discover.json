@@ -1,0 +1,63 @@
+{
+  "roles": [
+    {"id": "umum", "label": "Umum"},
+    {"id": "penjualan", "label": "Penjualan"},
+    {"id": "pemasaran", "label": "Pemasaran"},
+    {"id": "produk", "label": "Produk"},
+    {"id": "engineering", "label": "Engineering"},
+    {"id": "founder", "label": "Founder"},
+    {"id": "operasi", "label": "Operasi"},
+    {"id": "data", "label": "Data"},
+    {"id": "keuangan", "label": "Keuangan"},
+    {"id": "hukum", "label": "Hukum"},
+    {"id": "hr", "label": "HR"},
+    {"id": "karier", "label": "Karier"}
+  ],
+  "items": [
+    {"id": "karier-cover-letter", "title": "Susun surat lamaran", "description": "Disesuaikan dengan lowongan dan pengalaman Anda", "roles": ["karier", "umum"], "category": "Karier", "type": "writing", "idea": "Buat surat lamaran kerja yang disesuaikan dengan lowongan dan pengalaman saya."},
+    {"id": "karier-resume", "title": "Pertajam poin CV", "description": "Tulis ulang pengalaman agar cocok dengan posisi target", "roles": ["karier"], "category": "Karier", "type": "writing", "idea": "Tulis ulang poin pengalaman di CV saya agar lebih berdampak dan sesuai posisi yang saya incar."},
+    {"id": "karier-linkedin", "title": "Segarkan ringkasan LinkedIn", "description": "Posisikan profil untuk pindah karier", "roles": ["karier"], "category": "Karier", "type": "writing", "idea": "Tulis ulang bagian ringkasan LinkedIn saya agar menarik bagi perekrut di bidang yang ingin saya tuju."},
+    {"id": "karier-interview", "title": "Persiapan wawancara", "description": "Antisipasi pertanyaan dan rencanakan jawaban", "roles": ["karier", "hr"], "category": "Karier", "type": "planning", "idea": "Bantu saya menyiapkan wawancara kerja: pertanyaan yang mungkin muncul dan kerangka jawaban saya."},
+    {"id": "karier-star", "title": "Jawaban perilaku format STAR", "description": "Jawaban berbasis pengalaman nyata", "roles": ["karier"], "category": "Karier", "type": "writing", "idea": "Bantu saya menyusun jawaban wawancara berformat STAR dari pengalaman kerja saya."},
+    {"id": "karier-company-research", "title": "Riset perusahaan sebelum wawancara", "description": "Info kunci agar terdengar siap dan bisa bertanya tajam", "roles": ["karier"], "category": "Karier", "type": "research", "idea": "Riset sebuah perusahaan sebelum wawancara: bisnis, budaya, berita terbaru, dan pertanyaan cerdas untuk diajukan."},
+
+    {"id": "tulis-email-profesional", "title": "Tulis email profesional", "description": "Jelas dan percaya diri untuk situasi apa pun", "roles": ["umum", "penjualan"], "category": "Menulis & Email", "type": "writing", "idea": "Tulis email profesional yang jelas dan percaya diri untuk situasi tertentu."},
+    {"id": "tulis-poles-email", "title": "Poles draf email", "description": "Perbaiki kejelasan, nada, dan kesopanan", "roles": ["umum"], "category": "Menulis & Email", "type": "writing", "idea": "Perbaiki draf email saya agar lebih jelas, bernada tepat, dan profesional."},
+    {"id": "tulis-minta-atasan", "title": "Meminta sesuatu ke atasan", "description": "Permintaan yang sopan dan tegas ke pimpinan", "roles": ["umum", "operasi"], "category": "Menulis & Email", "type": "writing", "idea": "Tulis email permintaan kepada atasan senior yang sopan, singkat, dan jelas apa yang saya butuhkan."},
+    {"id": "tulis-topik-sulit", "title": "Email topik sensitif", "description": "Sampaikan hal sulit dengan nada yang pas", "roles": ["umum", "hr"], "category": "Menulis & Email", "type": "writing", "idea": "Bantu tulis email untuk topik sensitif di tempat kerja dengan nada empatik namun jelas."},
+    {"id": "tulis-menolak", "title": "Menolak dengan profesional", "description": "Tidak setuju atau menolak tanpa merusak hubungan", "roles": ["umum"], "category": "Menulis & Email", "type": "writing", "idea": "Tulis balasan yang menolak sebuah permintaan secara profesional tanpa merusak hubungan baik."},
+    {"id": "tulis-follow-up", "title": "Tindak lanjut tanpa respons", "description": "Pengingat sopan yang benar-benar dibalas", "roles": ["penjualan", "umum"], "category": "Menulis & Email", "type": "writing", "idea": "Tulis email tindak lanjut yang sopan untuk pesan sebelumnya yang belum dibalas."},
+    {"id": "tulis-terima-kasih", "title": "Email terima kasih", "description": "Tindak lanjut hangat setelah rapat atau wawancara", "roles": ["umum", "karier"], "category": "Menulis & Email", "type": "writing", "idea": "Tulis email terima kasih yang tulus setelah rapat atau wawancara."},
+
+    {"id": "plan-agenda", "title": "Susun agenda rapat", "description": "Agenda terstruktur yang mendorong keputusan", "roles": ["umum", "operasi", "produk"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Buat agenda rapat terstruktur dengan alokasi waktu yang mendorong keputusan."},
+    {"id": "plan-talking-points", "title": "Poin pembicaraan", "description": "Pertanyaan dan poin kunci untuk rapat mendatang", "roles": ["umum", "penjualan"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Siapkan poin pembicaraan dan pertanyaan kunci untuk rapat penting yang akan datang."},
+    {"id": "plan-tough-convo", "title": "Percakapan sulit", "description": "Skrip dan strategi untuk obrolan berisiko tinggi", "roles": ["hr", "umum"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Bantu saya menyiapkan skrip dan strategi untuk percakapan sulit di tempat kerja."},
+    {"id": "plan-raise", "title": "Negosiasi kenaikan gaji", "description": "Poin, waktu, dan pembingkaian pembicaraan kompensasi", "roles": ["karier"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Susun strategi dan poin pembicaraan untuk menegosiasikan kenaikan gaji."},
+    {"id": "plan-proposal", "title": "Proposal bisnis", "description": "Struktur pitch yang meyakinkan untuk sebuah proyek", "roles": ["founder", "produk", "penjualan"], "category": "Perencanaan & Keputusan", "type": "writing", "idea": "Susun proposal bisnis yang meyakinkan untuk sebuah proyek, lengkap dengan masalah, solusi, dan anggaran."},
+    {"id": "plan-business-case", "title": "Business case internal", "description": "Dapatkan dukungan pemangku kepentingan", "roles": ["produk", "operasi", "keuangan"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Buat business case internal terstruktur untuk mendapat persetujuan pemangku kepentingan."},
+    {"id": "plan-compare", "title": "Bandingkan opsi", "description": "Analisis berdampingan dengan rekomendasi jelas", "roles": ["umum", "produk", "keuangan"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Bandingkan beberapa opsi berdampingan berdasarkan kriteria, lalu beri rekomendasi yang jelas."},
+    {"id": "plan-roadmap", "title": "Peta jalan produk", "description": "Prioritas fitur untuk satu kuartal", "roles": ["produk", "founder"], "category": "Perencanaan & Keputusan", "type": "planning", "idea": "Susun peta jalan produk satu kuartal dengan prioritas, dampak, dan estimasi usaha."},
+
+    {"id": "riset-topik", "title": "Riset topik apa pun", "description": "Ringkasan menyeluruh untuk memahami sebuah subjek", "roles": ["umum"], "category": "Riset", "type": "research", "idea": "Buat ringkasan riset menyeluruh tentang sebuah topik yang ingin saya pahami."},
+    {"id": "riset-laporan", "title": "Susun laporan", "description": "Analisis terstruktur siap dibagikan", "roles": ["umum", "data", "keuangan"], "category": "Riset", "type": "research", "idea": "Susun laporan analisis terstruktur tentang sebuah topik yang siap dibagikan ke tim."},
+    {"id": "riset-status", "title": "Update status proyek", "description": "Laporan kemajuan yang jelas untuk pemangku kepentingan", "roles": ["operasi", "produk"], "category": "Riset", "type": "writing", "idea": "Tulis update status proyek yang jelas: kemajuan, hambatan, dan langkah berikutnya."},
+    {"id": "riset-howto", "title": "Panduan langkah demi langkah", "description": "Instruksi atau SOP yang mudah diikuti", "roles": ["operasi", "hr"], "category": "Riset", "type": "writing", "idea": "Buat panduan langkah demi langkah atau SOP untuk sebuah proses kerja."},
+    {"id": "riset-industry", "title": "Pahami industri dengan cepat", "description": "Pemain utama, tren, dan dinamika pasar", "roles": ["founder", "penjualan", "pemasaran"], "category": "Riset", "type": "research", "idea": "Jelaskan sebuah industri: pemain utama, tren, dan dinamika pasar yang perlu saya ketahui."},
+    {"id": "riset-market", "title": "Cuplikan pasar", "description": "Kondisi terkini, pergeseran, dan hal yang diawasi", "roles": ["founder", "keuangan", "pemasaran"], "category": "Riset", "type": "research", "idea": "Buat cuplikan kondisi pasar terkini: pergeseran terbaru dan hal-hal yang perlu diawasi."},
+    {"id": "riset-competitor", "title": "Analisis kompetitor", "description": "Kekuatan, kelemahan, dan peluang diferensiasi", "roles": ["produk", "pemasaran", "founder"], "category": "Riset", "type": "research", "idea": "Analisis beberapa kompetitor: kekuatan, kelemahan, harga, dan peluang diferensiasi."},
+
+    {"id": "ringkas-dokumen", "title": "Ringkas dokumen", "description": "Poin utama dokumen panjang dengan cepat", "roles": ["umum", "hukum"], "category": "Ringkasan", "type": "writing", "idea": "Ringkas sebuah dokumen panjang menjadi poin-poin utama yang mudah dipahami."},
+    {"id": "ringkas-poin-kunci", "title": "Ambil poin kunci", "description": "Sari artikel atau makalah penelitian", "roles": ["umum", "data"], "category": "Ringkasan", "type": "research", "idea": "Ambil poin-poin kunci dari artikel atau makalah penelitian beserta implikasinya."},
+    {"id": "ringkas-thread", "title": "Ringkas utas email", "description": "Apa yang terjadi, diputuskan, dan harus dilakukan", "roles": ["umum", "operasi"], "category": "Ringkasan", "type": "writing", "idea": "Ringkas utas email panjang: apa yang terjadi, apa yang diputuskan, dan tindakan saya."},
+    {"id": "ringkas-notulen", "title": "Rapikan catatan rapat", "description": "Catatan berantakan menjadi ringkasan dan langkah lanjut", "roles": ["umum", "operasi", "produk"], "category": "Ringkasan", "type": "writing", "idea": "Rapikan catatan rapat yang berantakan menjadi ringkasan, keputusan, dan daftar tindakan."},
+    {"id": "ringkas-sederhanakan", "title": "Sederhanakan dokumen rumit", "description": "Ubah teks padat atau teknis menjadi bahasa sehari-hari", "roles": ["hukum", "keuangan", "umum"], "category": "Ringkasan", "type": "writing", "idea": "Tulis ulang dokumen yang padat dan teknis menjadi bahasa sederhana yang mudah dipahami."},
+    {"id": "ringkas-jelaskan", "title": "Jelaskan hal teknis", "description": "Buat topik rumit mudah dipahami semua kalangan", "roles": ["engineering", "data", "umum"], "category": "Ringkasan", "type": "writing", "idea": "Jelaskan sebuah konsep teknis yang rumit agar mudah dipahami oleh orang awam."},
+
+    {"id": "kode-review", "title": "Tinjau kode", "description": "Temukan bug, risiko keamanan, dan perbaikan", "roles": ["engineering"], "category": "Kode & Data", "type": "code", "idea": "Tinjau potongan kode saya: temukan bug, risiko keamanan, dan saran perbaikan."},
+    {"id": "kode-debug", "title": "Debug sebuah galat", "description": "Telusuri akar masalah dan perbaikannya", "roles": ["engineering"], "category": "Kode & Data", "type": "code", "idea": "Bantu saya mendebug sebuah pesan galat: telusuri akar masalah dan usulkan perbaikan."},
+    {"id": "kode-refactor", "title": "Refactor kode", "description": "Rapikan struktur tanpa mengubah perilaku", "roles": ["engineering"], "category": "Kode & Data", "type": "code", "idea": "Refactor kode saya agar lebih mudah dibaca dan dirawat tanpa mengubah perilakunya."},
+    {"id": "kode-test", "title": "Buat unit test", "description": "Kasus uji untuk fungsi atau modul", "roles": ["engineering"], "category": "Kode & Data", "type": "code", "idea": "Tulis unit test yang mencakup kasus normal, kasus tepi, dan kasus gagal untuk sebuah fungsi."},
+    {"id": "data-analisis", "title": "Analisis data", "description": "Temuan dan visualisasi dari dataset", "roles": ["data", "keuangan"], "category": "Kode & Data", "type": "research", "idea": "Analisis sebuah dataset: temuan utama, anomali, dan visualisasi yang cocok."},
+    {"id": "otomasi-alur", "title": "Rancang alur otomasi", "description": "Pemicu, aksi, dan penanganan error", "roles": ["operasi", "engineering"], "category": "Kode & Data", "type": "automation", "idea": "Rancang alur otomasi di n8n atau Zapier yang memproses data masuk dan mengirim notifikasi."}
+  ]
+}

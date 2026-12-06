@@ -1,4 +1,9 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_riverpod/misc.dart' show Override;
+import 'package:prompt_generator/features/discover/domain/discover_item.dart';
+import 'package:prompt_generator/features/discover/providers.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -11,6 +16,12 @@ import 'package:prompt_generator/features/settings/data/settings_repository.dart
 import 'package:prompt_generator/features/settings/providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+final _catalog = DiscoverCatalog.fromJson(
+  Map<String, dynamic>.from(
+    jsonDecode(File("assets/discover/discover.json").readAsStringSync()) as Map,
+  ),
+);
+
 /// Menjalankan aplikasi penuh dengan penyimpanan di memori.
 Future<ProviderContainer> pumpApp(
   WidgetTester tester, {
@@ -20,6 +31,7 @@ Future<ProviderContainer> pumpApp(
   MemoryRepository? memories,
   SecureKeyStore? keyStore,
 }) async {
+  SharedPreferences.resetStatic();
   SharedPreferences.setMockInitialValues({});
   final prefs = await SharedPreferences.getInstance();
   tester.view.physicalSize = size;
@@ -29,6 +41,7 @@ Future<ProviderContainer> pumpApp(
 
   final container = ProviderContainer(
     overrides: [
+      discoverCatalogProvider.overrideWith((ref) async => _catalog),
       promptRepositoryProvider.overrideWithValue(prompts ?? PromptRepository()),
       memoryRepositoryProvider.overrideWithValue(
         memories ?? MemoryRepository(),

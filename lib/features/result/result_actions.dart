@@ -24,11 +24,40 @@ Future<Map<String, String>?> showVariablesDialog(
   BuildContext context,
   Set<String> names,
 ) {
-  final l = AppLocalizations.of(context);
-  final controllers = {for (final n in names) n: TextEditingController()};
   return showDialog<Map<String, String>>(
     context: context,
-    builder: (ctx) => AlertDialog(
+    builder: (ctx) => _VariablesDialog(names: names),
+  );
+}
+
+/// Dialog stateful agar controller di-dispose bersama widget, bukan saat
+/// animasi penutupan route masih berjalan.
+class _VariablesDialog extends StatefulWidget {
+  const _VariablesDialog({required this.names});
+
+  final Set<String> names;
+
+  @override
+  State<_VariablesDialog> createState() => _VariablesDialogState();
+}
+
+class _VariablesDialogState extends State<_VariablesDialog> {
+  late final Map<String, TextEditingController> _controllers = {
+    for (final n in widget.names) n: TextEditingController(),
+  };
+
+  @override
+  void dispose() {
+    for (final c in _controllers.values) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    return AlertDialog(
       title: Text(l.varsTitle),
       content: SizedBox(
         width: 420,
@@ -39,9 +68,9 @@ Future<Map<String, String>?> showVariablesDialog(
             children: [
               Text(l.varsBody),
               const SizedBox(height: 12),
-              for (final n in names) ...[
+              for (final n in widget.names) ...[
                 TextField(
-                  controller: controllers[n],
+                  controller: _controllers[n],
                   decoration: InputDecoration(labelText: n),
                 ),
                 const SizedBox(height: 8),
@@ -51,24 +80,23 @@ Future<Map<String, String>?> showVariablesDialog(
         ),
       ),
       actions: [
-        TextButton(onPressed: () => Navigator.pop(ctx), child: Text(l.cancel)),
         TextButton(
-          onPressed: () => Navigator.pop(ctx, <String, String>{}),
+          onPressed: () => Navigator.pop(context),
+          child: Text(l.cancel),
+        ),
+        TextButton(
+          onPressed: () => Navigator.pop(context, <String, String>{}),
           child: Text(l.varsSkip),
         ),
         FilledButton(
-          onPressed: () => Navigator.pop(ctx, {
-            for (final e in controllers.entries) e.key: e.value.text,
+          onPressed: () => Navigator.pop(context, {
+            for (final e in _controllers.entries) e.key: e.value.text,
           }),
           child: Text(l.varsCopy),
         ),
       ],
-    ),
-  ).whenComplete(() {
-    for (final c in controllers.values) {
-      c.dispose();
-    }
-  });
+    );
+  }
 }
 
 /// Teks final siap pakai; untuk template, meminta nilai variabel dulu.

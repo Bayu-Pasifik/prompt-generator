@@ -437,6 +437,18 @@ class AppLocalizationsId extends AppLocalizations {
   String get settingsApiKeySaved => 'API key tersimpan';
 
   @override
+  String get settingsApiKeyNone => 'Belum ada API key';
+
+  @override
+  String get settingsApiKeyRemove => 'Hapus key';
+
+  @override
+  String get settingsApiKeyShow => 'Tampilkan atau sembunyikan';
+
+  @override
+  String get settingsModelHint => 'ID model, mis. claude-sonnet-5-5';
+
+  @override
   String get settingsModel => 'Model';
 
   @override

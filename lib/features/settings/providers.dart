@@ -20,6 +20,12 @@ class SettingsNotifier extends Notifier<AppSettings> {
     state = change(state);
     await ref.read(settingsRepositoryProvider).save(state);
   }
+
+  /// Hapus semua preferensi dan kembali ke bawaan.
+  Future<void> reset() async {
+    await ref.read(settingsRepositoryProvider).clear();
+    state = const AppSettings();
+  }
 }
 
 final settingsProvider = NotifierProvider<SettingsNotifier, AppSettings>(

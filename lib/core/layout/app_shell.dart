@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/generator/generator_controller.dart';
 import '../../features/library/providers.dart';
 import '../../features/result/providers.dart';
 import '../../l10n/app_localizations.dart';
@@ -174,6 +175,7 @@ class _SidebarContent extends ConsumerWidget {
             const SizedBox(height: 12),
             FilledButton.icon(
               onPressed: () {
+                ref.read(generatorProvider).cancel(silent: true);
                 ref.read(resultProvider.notifier).startBlank();
                 _go(context, Routes.create);
               },

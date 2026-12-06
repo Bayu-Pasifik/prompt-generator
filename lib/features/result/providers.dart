@@ -133,6 +133,15 @@ class ResultController extends Notifier<ResultState> {
     _scheduleSave();
   }
 
+  /// Pembaruan sementara saat streaming: tanpa undo dan tanpa simpan.
+  void applyStreaming(PromptSections s, {String? title}) {
+    final r = state.record;
+    if (r == null) return;
+    var next = r.copyWith(sections: s);
+    if (title != null && title.isNotEmpty) next = next.copyWith(title: title);
+    state = state.copyWith(record: next);
+  }
+
   void setMeta({PromptType? type, String? model}) {
     final r = state.record;
     if (r == null) return;
