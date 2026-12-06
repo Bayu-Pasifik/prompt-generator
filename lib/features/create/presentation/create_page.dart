@@ -12,6 +12,7 @@ import '../../../l10n/labels.dart';
 import '../../discover/domain/discover_item.dart';
 import '../../discover/presentation/discover_section.dart';
 import '../../generator/generator_controller.dart';
+import '../../generator/quick_mode.dart';
 import '../../memories/providers.dart';
 import '../../result/providers.dart';
 import '../../settings/presentation/readiness.dart';
@@ -53,6 +54,22 @@ class _CreatePageState extends ConsumerState<CreatePage> {
     super.dispose();
   }
 
+  void _quick() {
+    final idea = _idea.text.trim();
+    if (idea.isEmpty) {
+      _focus.requestFocus();
+      return;
+    }
+    runQuickMode(
+      ref,
+      idea: idea,
+      type: _type,
+      asTemplate: _template,
+      useMemories: _useMemories,
+    );
+    context.go(Routes.result);
+  }
+
   Future<void> _submit() async {
     final l = AppLocalizations.of(context);
     final idea = _idea.text.trim();
@@ -63,7 +80,7 @@ class _CreatePageState extends ConsumerState<CreatePage> {
       _focus.requestFocus();
       return;
     }
-    if (!await ensureReadyToGenerate(context, ref)) return;
+    if (!await ensureReadyToGenerate(context, ref, onQuick: _quick)) return;
     if (!mounted) return;
     final gen = ref.read(generatorProvider);
     gen.cancel(silent: true);
@@ -233,19 +250,30 @@ class _CreatePageState extends ConsumerState<CreatePage> {
                   ),
                 ),
                 const SizedBox(height: 8),
-                Center(
-                  child: Tooltip(
-                    message: l.manualModeHint,
-                    child: TextButton.icon(
-                      onPressed: () {
-                        ref.read(generatorProvider).cancel(silent: true);
-                        ref.read(resultProvider.notifier).startBlank();
-                        context.go(Routes.manual);
-                      },
-                      icon: const Icon(Icons.edit_note),
-                      label: Text(l.manualMode),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  children: [
+                    Tooltip(
+                      message: l.quickModeHint,
+                      child: TextButton.icon(
+                        onPressed: _idea.text.trim().isEmpty ? null : _quick,
+                        icon: const Icon(Icons.bolt),
+                        label: Text(l.quickMode),
+                      ),
                     ),
-                  ),
+                    Tooltip(
+                      message: l.manualModeHint,
+                      child: TextButton.icon(
+                        onPressed: () {
+                          ref.read(generatorProvider).cancel(silent: true);
+                          ref.read(resultProvider.notifier).startBlank();
+                          context.go(Routes.manual);
+                        },
+                        icon: const Icon(Icons.edit_note),
+                        label: Text(l.manualMode),
+                      ),
+                    ),
+                  ],
                 ),
                 const SizedBox(height: 32),
                 DiscoverSection(onPick: _pick),

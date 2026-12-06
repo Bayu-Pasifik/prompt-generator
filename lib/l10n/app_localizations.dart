@@ -220,6 +220,30 @@ abstract class AppLocalizations {
   /// **'Isi enam bagian sendiri, tanpa AI'**
   String get manualModeHint;
 
+  /// No description provided for @quickMode.
+  ///
+  /// In id, this message translates to:
+  /// **'Mode Cepat'**
+  String get quickMode;
+
+  /// No description provided for @quickModeHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Susun kerangka otomatis dari templat, tanpa AI dan tanpa internet'**
+  String get quickModeHint;
+
+  /// No description provided for @quickModeLabel.
+  ///
+  /// In id, this message translates to:
+  /// **'Mode Cepat (offline)'**
+  String get quickModeLabel;
+
+  /// No description provided for @useQuick.
+  ///
+  /// In id, this message translates to:
+  /// **'Pakai Mode Cepat'**
+  String get useQuick;
+
   /// No description provided for @typeAuto.
   ///
   /// In id, this message translates to:
@@ -1051,7 +1075,7 @@ abstract class AppLocalizations {
   /// No description provided for @needKeyBody.
   ///
   /// In id, this message translates to:
-  /// **'Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Manual tanpa AI.'**
+  /// **'Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Cepat (kerangka otomatis, offline) atau Mode Manual, keduanya tanpa AI.'**
   String get needKeyBody;
 
   /// No description provided for @openSettings.

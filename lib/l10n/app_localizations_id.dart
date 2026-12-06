@@ -75,6 +75,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get manualModeHint => 'Isi enam bagian sendiri, tanpa AI';
 
   @override
+  String get quickMode => 'Mode Cepat';
+
+  @override
+  String get quickModeHint =>
+      'Susun kerangka otomatis dari templat, tanpa AI dan tanpa internet';
+
+  @override
+  String get quickModeLabel => 'Mode Cepat (offline)';
+
+  @override
+  String get useQuick => 'Pakai Mode Cepat';
+
+  @override
   String get typeAuto => 'Auto';
 
   @override
@@ -517,7 +530,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get needKeyBody =>
-      'Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Manual tanpa AI.';
+      'Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Cepat (kerangka otomatis, offline) atau Mode Manual, keduanya tanpa AI.';
 
   @override
   String get openSettings => 'Buka Pengaturan';

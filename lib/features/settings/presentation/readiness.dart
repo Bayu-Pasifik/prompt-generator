@@ -9,7 +9,11 @@ import '../providers.dart';
 
 /// Memastikan API key ada dan pemberitahuan privasi sudah disetujui sebelum
 /// memanggil LLM. Mengembalikan true bila boleh lanjut.
-Future<bool> ensureReadyToGenerate(BuildContext context, WidgetRef ref) async {
+Future<bool> ensureReadyToGenerate(
+  BuildContext context,
+  WidgetRef ref, {
+  VoidCallback? onQuick,
+}) async {
   final l = AppLocalizations.of(context);
 
   final hasKey = await ref.read(apiKeyProvider.future);
@@ -21,6 +25,11 @@ Future<bool> ensureReadyToGenerate(BuildContext context, WidgetRef ref) async {
         title: Text(l.needKeyTitle),
         content: Text(l.needKeyBody),
         actions: [
+          if (onQuick != null)
+            TextButton(
+              onPressed: () => Navigator.pop(ctx, 'quick'),
+              child: Text(l.useQuick),
+            ),
           TextButton(
             onPressed: () => Navigator.pop(ctx, 'manual'),
             child: Text(l.useManual),
@@ -33,7 +42,9 @@ Future<bool> ensureReadyToGenerate(BuildContext context, WidgetRef ref) async {
       ),
     );
     if (!context.mounted) return false;
-    if (choice == 'manual') {
+    if (choice == 'quick') {
+      onQuick?.call();
+    } else if (choice == 'manual') {
       ref.read(resultProvider.notifier).startBlank();
       context.go(Routes.manual);
     } else if (choice == 'settings') {

@@ -17,7 +17,9 @@ Prasyarat Windows: Flutter stabil dan Visual Studio dengan workload "Desktop dev
 
 ## API key (BYOK)
 
-Aplikasi memakai key Anda sendiri. Buka Pengaturan, pilih penyedia (Anthropic atau endpoint kompatibel OpenAI), tempel key, pilih model, lalu "Uji koneksi". Key disimpan di secure storage perangkat dan hanya dikirim ke penyedia yang Anda pilih. Tanpa key, Mode Manual tetap bisa dipakai penuh.
+**Tanpa key:** pilih **Mode Cepat** (ikon petir) di halaman Buat. Kerangka enam bagian disusun offline dari templat per tipe, tanpa AI dan tanpa internet. Hasilnya panduan siap edit, bukan tulisan pintar. **Mode Manual** juga tetap tersedia.
+
+Untuk hasil AI, aplikasi memakai key Anda sendiri. Buka Pengaturan, pilih penyedia (Anthropic atau endpoint kompatibel OpenAI), tempel key, pilih model, lalu "Uji koneksi". Key disimpan di secure storage perangkat dan hanya dikirim ke penyedia yang Anda pilih. Tanpa key, Mode Manual tetap bisa dipakai penuh.
 
 ## Privasi
 

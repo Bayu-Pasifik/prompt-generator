@@ -22,6 +22,10 @@
   "promptTypeLabel": "Tipe",
   "manualMode": "Mode Manual",
   "manualModeHint": "Isi enam bagian sendiri, tanpa AI",
+  "quickMode": "Mode Cepat",
+  "quickModeHint": "Susun kerangka otomatis dari templat, tanpa AI dan tanpa internet",
+  "quickModeLabel": "Mode Cepat (offline)",
+  "useQuick": "Pakai Mode Cepat",
 
   "typeAuto": "Auto",
   "typeAutoDesc": "AI memilih tipe yang cocok",
@@ -180,7 +184,7 @@
   "privacyNotice": "Ide dan memori Anda dikirim ke penyedia LLM pilihan Anda saat menekan Buat. Lanjutkan?",
   "privacyContinue": "Lanjutkan",
   "needKeyTitle": "API key belum diatur",
-  "needKeyBody": "Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Manual tanpa AI.",
+  "needKeyBody": "Untuk menyusun prompt dengan AI, masukkan API key penyedia LLM Anda di Pengaturan. Atau pakai Mode Cepat (kerangka otomatis, offline) atau Mode Manual, keduanya tanpa AI.",
   "openSettings": "Buka Pengaturan",
   "useManual": "Pakai Mode Manual",
 
